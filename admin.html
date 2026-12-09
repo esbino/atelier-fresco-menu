@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>메뉴 관리 · ATELIER FRESCO Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="./css/admin.css" />
+</head>
+<body>
+  <header class="admin-header">
+    <div class="admin-container admin-header__inner">
+      <div>
+        <p class="admin-eyebrow">MENU MANAGER · EASY EDITOR</p>
+        <h1 class="admin-title">젤라또 QR 메뉴 관리자</h1>
+      </div>
+      <div class="admin-header__actions">
+        <a href="./index.html" class="btn btn--ghost">고객용 메뉴 보기</a>
+        <button type="button" id="btn-download-json" class="btn btn--outline">JSON 다운로드</button>
+        <button type="button" id="btn-save-server" class="btn btn--primary">로컬 파일에 바로 저장</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="admin-container">
+      <div id="admin-toast" class="admin-toast" role="status" aria-live="polite" hidden></div>
+
+      <section class="admin-card admin-card--guide">
+        <h2 class="admin-card__title">간편 운영 안내</h2>
+        <p class="admin-card__desc">
+          이 페이지에서 브랜드 정보, 샘플 안내 배너, 12가지 플레이버의 한글명·영문명·설명·원재료·알레르기·품절 여부를 수정할 수 있습니다.
+          로컬 서버(<code>serve.ps1</code> / <code>start-server.bat</code>) 실행 중에는 <strong>로컬 파일에 바로 저장</strong> 버튼으로 <code>data/flavors.json</code>이 즉시 업데이트되며,
+          정적 호스팅 환경에서는 <strong>JSON 다운로드</strong> 후 <code>data/flavors.json</code> 파일을 교체하시면 됩니다.
+        </p>
+      </section>
+
+      <!-- Brand & Store Settings -->
+      <section class="admin-card">
+        <div class="admin-card__head">
+          <h2 class="admin-card__title">브랜드 및 매장 기본 정보</h2>
+          <label class="toggle-inline">
+            <input type="checkbox" id="field-is-sample-menu" />
+            <span>상단 SAMPLE MENU 배너 표시</span>
+          </label>
+        </div>
+
+        <div class="form-grid form-grid--2">
+          <label class="field">
+            <span class="field__label">브랜드 영문명</span>
+            <input type="text" id="field-brand-en" class="field__input" />
+          </label>
+          <label class="field">
+            <span class="field__label">브랜드 한글명</span>
+            <input type="text" id="field-brand-ko" class="field__input" />
+          </label>
+          <label class="field">
+            <span class="field__label">태그라인</span>
+            <input type="text" id="field-brand-tagline" class="field__input" />
+          </label>
+          <label class="field">
+            <span class="field__label">최종 업데이트 날짜</span>
+            <input type="text" id="field-last-updated" class="field__input" placeholder="YYYY-MM-DD" />
+          </label>
+        </div>
+
+        <div class="form-grid form-grid--1">
+          <label class="field">
+            <span class="field__label">오늘의 메뉴 안내 문구</span>
+            <textarea id="field-daily-note" class="field__textarea" rows="2"></textarea>
+          </label>
+          <label class="field">
+            <span class="field__label">공통 알레르기 · 교차오염 안내</span>
+            <textarea id="field-cross-notice" class="field__textarea" rows="2"></textarea>
+          </label>
+        </div>
+
+        <div class="form-grid form-grid--2">
+          <label class="field">
+            <span class="field__label">매장 주소</span>
+            <input type="text" id="field-store-address" class="field__input" />
+          </label>
+          <label class="field">
+            <span class="field__label">영업시간</span>
+            <input type="text" id="field-store-hours" class="field__input" />
+          </label>
+          <label class="field">
+            <span class="field__label">인스타그램</span>
+            <input type="text" id="field-store-instagram" class="field__input" />
+          </label>
+          <label class="field">
+            <span class="field__label">연락처</span>
+            <input type="text" id="field-store-phone" class="field__input" />
+          </label>
+        </div>
+      </section>
+
+      <!-- 12 Flavors Editor -->
+      <section class="admin-section">
+        <div class="admin-section__head">
+          <div>
+            <p class="admin-eyebrow">FLAVOR LINEUP</p>
+            <h2 class="admin-section__title">플레이버 목록 (<span id="flavor-count">12</span>종)</h2>
+          </div>
+          <button type="button" id="btn-add-flavor" class="btn btn--outline">+ 플레이버 추가</button>
+        </div>
+
+        <div id="flavor-editor-list" class="flavor-editor-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="./js/admin.js"></script>
+</body>
+</html>

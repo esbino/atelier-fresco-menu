@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-12-07",
+    "isSampleMenu": true,
+    "sampleBannerText": "SAMPLE MENU · 현재 브랜드명, 가격, 매장 정보 및 일부 원재료 설명은 창업 준비용 샘플 데이터입니다."
+  },
+  "brand": {
+    "nameEn": "ATELIER FRESCO",
+    "nameKo": "아틀리에 프레스코",
+    "tagline": "Artisanal Gelateria · Small-Batch Daily",
+    "isSample": true,
+    "sampleNote": "샘플 브랜드명 (실제 브랜드명으로 변경해 주세요)",
+    "dailyNote": "매일 아침 소량 생산하는 12가지 시즈널 젤라또입니다. 원하시는 플레이버를 선택해 상세 설명과 알레르기 정보를 확인해 주세요.",
+    "crossContaminationNotice": "모든 플레이버는 우유, 달걀, 견과류(피스타치오·헤이즐넛·아몬드), 대두, 밀을 함께 사용하는 동일 작업 공간에서 소량 생산됩니다. 심한 알레르기가 있으신 고객님께서는 주문 전 직원에게 반드시 문의해 주세요."
+  },
+  "servingOptions": [
+    {
+      "nameKo": "싱글 컵 / 콘",
+      "nameEn": "Piccolo · 1 Flavor",
+      "price": "₩5,500",
+      "isSample": true
+    },
+    {
+      "nameKo": "더블 컵 / 콘",
+      "nameEn": "Medio · 2 Flavors",
+      "price": "₩6,800",
+      "isSample": true
+    },
+    {
+      "nameKo": "테이크아웃 박스",
+      "nameEn": "Famiglia · 3–4 Flavors (500ml)",
+      "price": "₩22,000",
+      "isSample": true
+    }
+  ],
+  "storeInfo": {
+    "address": "[샘플 주소] 서울특별시 성동구 연무장길 00, 1층",
+    "hours": "[샘플 영업시간] 매일 12:00 – 21:30 (라스트오더 21:00)",
+    "instagram": "@atelier.fresco.sample",
+    "phone": "02-0000-0000 (샘플 연락처)",
+    "isSample": true
+  },
+  "flavors": [
+    {
+      "id": "fior-di-latte",
+      "number": "01",
+      "nameKo": "피오르 디 라떼",
+      "nameEn": "Fior di Latte",
+      "category": "milk",
+      "categoryLabel": "밀크 베이스",
+      "isSignature": true,
+      "isVegan": false,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/01-fior-di-latte.jpg",
+      "shortNote": "신선한 목장 원유의 순수한 고소함과 매끄러운 밀도",
+      "description": "이탈리아 정통 젤라또의 기준이 되는 가장 순수한 우유 베이스 플레이버입니다. 향료를 일절 넣지 않고 저온 살균한 신선한 목장 원유와 생크림 본연의 단맛과 부드러운 질감을 극대화했습니다.",
+      "originNote": "[샘플 원재료 안내] 국내산 저온살균 목장 원유 · 유기농 비정제 설탕",
+      "tastingProfile": {
+        "sweetness": 2,
+        "richness": 4,
+        "freshness": 3
+      },
+      "allergens": ["우유"],
+      "allergenDetail": "우유 및 유크림이 포함되어 있습니다."
+    },
+    {
+      "id": "pistacchio-di-bronte",
+      "number": "02",
+      "nameKo": "브론테 피스타치오",
+      "nameEn": "Pistacchio di Bronte",
+      "category": "milk",
+      "categoryLabel": "밀크 베이스",
+      "isSignature": true,
+      "isVegan": false,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/02-pistacchio.jpg",
+      "shortNote": "저온 로스팅한 시칠리아 피스타치오의 깊은 고소함과 은은한 솔트 노트",
+      "description": "에트나 화산 토양에서 자란 시칠리아 브론테 피스타치오를 직접 로스팅해 맷돌 방식으로 곱게 갈아 넣었습니다. 인위적인 색소 없이 원물 고유의 차분한 올리브빛과 묵직하고 고소한 여운이 특징입니다.",
+      "originNote": "[샘플 원재료 안내] 이탈리아 시칠리아산 피스타치오 · 천일염",
+      "tastingProfile": {
+        "sweetness": 2,
+        "richness": 5,
+        "freshness": 1
+      },
+      "allergens": ["우유", "견과류(피스타치오)"],
+      "allergenDetail": "우유 및 견과류(피스타치오)가 포함되어 있습니다."
+    },
+    {
+      "id": "nocciola-del-piemonte",
+      "number": "03",
+      "nameKo": "피에몬테 헤이즐넛",
+      "nameEn": "Nocciola del Piemonte",
+      "category": "milk",
+      "categoryLabel": "밀크 베이스",
+      "isSignature": false,
+      "isVegan": false,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/03-nocciola.jpg",
+      "shortNote": "진하게 볶아낸 IGP 헤이즐넛의 너티한 향기와 실키한 바디감",
+      "description": "풍미가 뛰어난 이탈리아 피에몬테산 헤이즐넛을 깊게 로스팅해 완성한 클래식 너트 젤라또입니다. 입안 가득 퍼지는 구운 견과의 향과 깔끔하게 마무리되는 단맛이 조화롭습니다.",
+      "originNote": "[샘플 원재료 안내] 이탈리아 피에몬테 IGP 헤이즐넛 페이스트",
+      "tastingProfile": {
+        "sweetness": 3,
+        "richness": 5,
+        "freshness": 1
+      },
+      "allergens": ["우유", "견과류(헤이즐넛)"],
+      "allergenDetail": "우유 및 견과류(헤이즐넛)가 포함되어 있습니다."
+    },
+    {
+      "id": "cioccolato-fondente",
+      "number": "04",
+      "nameKo": "다크 초콜릿 70%",
+      "nameEn": "Cioccolato Fondente 70%",
+      "category": "sorbet",
+      "categoryLabel": "비건 · 소르베",
+      "isSignature": true,
+      "isVegan": true,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/04-dark-chocolate.jpg",
+      "shortNote": "우유 없이 싱글 오리진 카카오와 물로 완성한 묵직하고 깔끔한 다크 소르베",
+      "description": "유제품을 전혀 사용하지 않고 싱글 오리진 70% 다크 커버춰와 정제수만으로 쫀득한 텍스처를 구현한 비건 다크 초콜릿입니다. 파베 초콜릿처럼 진하지만 끝맛이 놀라울 만큼 깔끔합니다.",
+      "originNote": "[샘플 원재료 안내] 프랑스 발로나 과나하 70% 다크 커버춰 (비건 레시피)",
+      "tastingProfile": {
+        "sweetness": 2,
+        "richness": 5,
+        "freshness": 2
+      },
+      "allergens": ["대두"],
+      "allergenDetail": "우유·달걀은 미포함(비건)이나 초콜릿 내 대두 레시틴이 포함되어 있습니다."
+    },
+    {
+      "id": "stracciatella",
+      "number": "05",
+      "nameKo": "스트라차텔라",
+      "nameEn": "Stracciatella",
+      "category": "milk",
+      "categoryLabel": "밀크 베이스",
+      "isSignature": false,
+      "isVegan": false,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/05-stracciatella.jpg",
+      "shortNote": "순수한 생우유 젤라또 사이로 부서지는 얇은 다크 초콜릿 칩",
+      "description": "피오르 디 라떼 베이스가 얼어가는 순간, 따뜻하게 녹인 다크 초콜릿을 얇게 흘려 넣어 결을 살린 정통 스트라차텔라입니다. 부드러운 우유 풍미와 오독오독 씹히는 초콜릿의 식감 대비가 매력적입니다.",
+      "originNote": "[샘플 원재료 안내] 목장 원유 · 64% 다크 초콜릿 수제 칩",
+      "tastingProfile": {
+        "sweetness": 3,
+        "richness": 4,
+        "freshness": 2
+      },
+      "allergens": ["우유", "대두"],
+      "allergenDetail": "우유 및 초콜릿 내 대두 레시틴이 포함되어 있습니다."
+    },
+    {
+      "id": "vaniglia-del-madagascar",
+      "number": "06",
+      "nameKo": "마다가스카르 바닐라 빈",
+      "nameEn": "Vaniglia del Madagascar",
+      "category": "milk",
+      "categoryLabel": "밀크 베이스",
+      "isSignature": false,
+      "isVegan": false,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/06-vanilla-bean.jpg",
+      "shortNote": "통 바닐라 빈을 24시간 냉침해 우려낸 우아하고 크리미한 커스터드 풍미",
+      "description": "최상급 마다가스카르산 버번 바닐라 빈의 씨앗과 껍질을 우유에 24시간 천천히 우려내어 만든 클래식 젤라또입니다. 은은한 달걀 노른자의 커스터드 질감과 자연스러운 바닐라 향이 입안을 감쌉니다.",
+      "originNote": "[샘플 원재료 안내] 마다가스카르 버번 바닐라 빈 · 동물복지 유정란",
+      "tastingProfile": {
+        "sweetness": 3,
+        "richness": 4,
+        "freshness": 2
+      },
+      "allergens": ["우유", "달걀"],
+      "allergenDetail": "우유 및 달걀(노른자)이 포함되어 있습니다."
+    },
+    {
+      "id": "tiramisu-al-mascarpone",
+      "number": "07",
+      "nameKo": "마스카포네 티라미수",
+      "nameEn": "Tiramisù al Mascarpone",
+      "category": "milk",
+      "categoryLabel": "밀크 베이스",
+      "isSignature": false,
+      "isVegan": false,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/07-tiramisu.jpg",
+      "shortNote": "신선한 마스카포네 치즈와 스페셜티 에스프레소 리플의 조화",
+      "description": "이탈리아산 마스카포네 치즈를 듬뿍 넣은 부드러운 치즈 베이스에 갓 추출한 에스프레소 시럽과 사보이아르디 비스킷 크럼을 레이어링했습니다. 디저트 한 접시를 그대로 담아낸 풍성한 맛입니다.",
+      "originNote": "[샘플 원재료 안내] 이탈리아 마스카포네 치즈 · 자체 로스팅 에스프레소 · 무가당 코코아",
+      "tastingProfile": {
+        "sweetness": 3,
+        "richness": 5,
+        "freshness": 1
+      },
+      "allergens": ["우유", "달걀", "밀"],
+      "allergenDetail": "우유(마스카포네), 달걀, 밀(비스킷 크럼)이 포함되어 있습니다. 소량의 카페인이 함유되어 있습니다."
+    },
+    {
+      "id": "riso-di-icheon",
+      "number": "08",
+      "nameKo": "이천 쌀 젤라또",
+      "nameEn": "Riso di Icheon",
+      "category": "milk",
+      "categoryLabel": "밀크 베이스",
+      "isSignature": true,
+      "isVegan": false,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/08-icheon-rice.jpg",
+      "shortNote": "은은하게 씹히는 이천 햅쌀 알갱이와 담백하고 구수한 여운",
+      "description": "이천산 햅쌀을 우유에 천천히 뭉근하게 끓여 곡물 고유의 단맛을 끌어냈습니다. 쫀득한 젤라또 사이로 톡톡 씹히는 부드러운 쌀알의 식감이 한국적인 감성과 이탈리아 제법을 자연스럽게 잇습니다.",
+      "originNote": "[샘플 원재료 안내] 경기도 이천 햅쌀 · 저온살균 목장 원유",
+      "tastingProfile": {
+        "sweetness": 2,
+        "richness": 3,
+        "freshness": 3
+      },
+      "allergens": ["우유"],
+      "allergenDetail": "우유가 포함되어 있습니다."
+    },
+    {
+      "id": "jeju-organic-matcha",
+      "number": "09",
+      "nameKo": "제주 유기농 말차",
+      "nameEn": "Jeju Organic Matcha",
+      "category": "milk",
+      "categoryLabel": "밀크 베이스",
+      "isSignature": false,
+      "isVegan": false,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/09-jeju-matcha.jpg",
+      "shortNote": "첫물 유기농 제주 말차의 쌉싸름한 감칠맛과 차분한 여운",
+      "description": "제주 다원에서 수확한 세레모니얼 등급 유기농 첫물 말차를 넉넉하게 배합했습니다. 과한 단맛을 덜어내어 녹차 본연의 깊은 감칠맛과 깔끔한 쌉싸름함이 돋보이는 어른스러운 플레이버입니다.",
+      "originNote": "[샘플 원재료 안내] 제주 유기농 첫물 말차 · 목장 원유",
+      "tastingProfile": {
+        "sweetness": 2,
+        "richness": 4,
+        "freshness": 3
+      },
+      "allergens": ["우유"],
+      "allergenDetail": "우유가 포함되어 있으며, 녹차 유래 소량의 카페인이 함유되어 있습니다."
+    },
+    {
+      "id": "caramello-salato",
+      "number": "10",
+      "nameKo": "솔티드 카라멜",
+      "nameEn": "Caramello Salato",
+      "category": "milk",
+      "categoryLabel": "밀크 베이스",
+      "isSignature": false,
+      "isVegan": false,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/10-salted-caramel.jpg",
+      "shortNote": "깊게 캐러멜라이징한 수제 번트 카라멜과 게랑드 소금의 균형",
+      "description": "동냄비에서 호박빛이 돌 때까지 천천히 끓여낸 수제 번트 카라멜에 프랑스 게랑드 플뢰르 드 셀을 더했습니다. 쌉쌀한 카라멜 향과 섬세한 짠맛이 어우러져 질리지 않는 깊은 풍미를 선사합니다.",
+      "originNote": "[샘플 원재료 안내] 수제 번트 카라멜 · 프랑스 게랑드 천일염 · 발효 버터",
+      "tastingProfile": {
+        "sweetness": 4,
+        "richness": 5,
+        "freshness": 1
+      },
+      "allergens": ["우유"],
+      "allergenDetail": "우유 및 유크림(버터)이 포함되어 있습니다."
+    },
+    {
+      "id": "sorbetto-al-limone",
+      "number": "11",
+      "nameKo": "시칠리아 레몬 소르베",
+      "nameEn": "Sorbetto al Limone",
+      "category": "sorbet",
+      "categoryLabel": "비건 · 소르베",
+      "isSignature": false,
+      "isVegan": true,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/11-sicilian-lemon.jpg",
+      "shortNote": "생레몬 착즙과 제스트의 맑고 산뜻한 시트러스 아로마",
+      "description": "갓 착즙한 시칠리아산 레몬 주스와 얇게 간 레몬 제스트로 완성한 청량한 비건 소르베입니다. 샤베트처럼 거칠지 않고 눈처럼 곱고 실키하게 녹아내려 리프레시용으로 가장 추천합니다.",
+      "originNote": "[샘플 원재료 안내] 이탈리아 시칠리아산 생레몬 착즙 · 레몬 제스트 (비건)",
+      "tastingProfile": {
+        "sweetness": 2,
+        "richness": 1,
+        "freshness": 5
+      },
+      "allergens": [],
+      "allergenDetail": "주요 알레르기 유발 성분 미포함 (비건 · 유제품 프리). 단, 동일 시설 내 우유·견과류 취급."
+    },
+    {
+      "id": "sorbetto-ai-lamponi",
+      "number": "12",
+      "nameKo": "제철 산딸기 소르베",
+      "nameEn": "Sorbetto ai Lamponi",
+      "category": "sorbet",
+      "categoryLabel": "비건 · 소르베",
+      "isSignature": false,
+      "isVegan": true,
+      "isSoldOut": false,
+      "isSample": true,
+      "image": "./images/flavors/12-raspberry-sorbet.jpg",
+      "shortNote": "잘 익은 산딸기를 55% 이상 담아낸 생동감 있는 새콤달콤함",
+      "description": "제철에 수확한 산딸기를 고함량으로 갈아 넣어 과실 자체의 선명한 루비 컬러와 진한 베리 향을 그대로 살렸습니다. 씨앗을 곱게 걸러내어 벨벳처럼 부드러운 과일 소르베를 경험하실 수 있습니다.",
+      "originNote": "[샘플 원재료 안내] 국내산·유럽산 블렌드 산딸기 퓨레 55% 이상 (비건)",
+      "tastingProfile": {
+        "sweetness": 3,
+        "richness": 2,
+        "freshness": 5
+      },
+      "allergens": [],
+      "allergenDetail": "주요 알레르기 유발 성분 미포함 (비건 · 유제품 프리). 단, 동일 시설 내 우유·견과류 취급."
+    }
+  ]
+}
